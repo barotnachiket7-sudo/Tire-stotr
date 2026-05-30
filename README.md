@@ -1,2 +1,2 @@
 # Tire-stotr
-lorem
+It is an tire store wen
